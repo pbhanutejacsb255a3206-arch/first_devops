@@ -4,24 +4,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+    <meta name="description" content="Modern responsive website">
+    <title>Modern Website</title>
 
-    <!-- Connect CSS file -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Welcome to My Website</h1>
-        <p>This is my first HTML and CSS project.</p>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Nova<span>.</span></a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#contact" class="nav-btn">Get Started</a>
+        </div>
     </header>
 
     <main>
-        <h2>About Me</h2>
-        <p>I am learning HTML, CSS and Git.</p>
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="tag">✦ BUILD SOMETHING AMAZING</span>
 
-        <button>Get Started</button>
+                    <h1>
+                        Create Your
+                        <span>Digital Future.</span>
+                    </h1>
+
+                    <p>
+                        Experience a modern digital platform designed
+                        to help you grow, innovate, and achieve more.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#services" class="primary-btn">
+                            Explore More →
+                        </a>
+                        <a href="#about" class="secondary-btn">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="card-icon">✦</div>
+                    <h2>Think Bigger.</h2>
+                    <p>Turn your ideas into meaningful experiences.</p>
+
+                    <div class="stats">
+                        <div>
+                            <h3>100%</h3>
+                            <span>Creative</span>
+                        </div>
+                        <div>
+                            <h3>24/7</h3>
+                            <span>Innovation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="container">
+                <span class="tag">WHO WE ARE</span>
+                <h2 class="section-title">
+                    Design meets <span>innovation.</span>
+                </h2>
+                <p class="section-description">
+                    We believe great design creates great experiences.
+                    Our goal is to make technology simple, beautiful,
+                    and accessible.
+                </p>
+            </div>
+        </section>
+
+        <section class="services section" id="services">
+            <div class="container">
+                <span class="tag">WHAT WE OFFER</span>
+                <h2 class="section-title">Our Services</h2>
+
+                <div class="service-grid">
+                    <article class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>UI / UX Design</h3>
+                        <p>Beautiful and intuitive user experiences.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Web Development</h3>
+                        <p>Fast, responsive, modern websites.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🚀</div>
+                        <h3>Digital Growth</h3>
+                        <p>Creative solutions for digital success.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="container contact-content">
+                <h2>Ready to create something great?</h2>
+                <p>Let's bring your next big idea to life.</p>
+                <a href="mailto:hello@example.com" class="primary-btn">
+                    Contact Us →
+                </a>
+            </div>
+        </section>
     </main>
+
+    <footer>
+        <div class="container footer-content">
+            <a href="#" class="logo">Nova<span>.</span></a>
+            <p>© 2026 Nova. All rights reserved.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
